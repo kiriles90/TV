@@ -146,16 +146,16 @@ a.extCh:hover::after {
     pointer-events: auto;
 }
 
-#tbar a:nth-child(5) {
+#tbar a:nth-child(7) {
     margin-right: 28px;
 }
 
-#tbar a:nth-child(6) {
+#tbar a:nth-child(8) {
     vertical-align: middle;
     margin-right: 1px;
 }
 
-#tbar a:nth-child(7) {
+#tbar a:nth-child(9) {
     vertical-align: middle;
     margin-right: 1px;
 }
